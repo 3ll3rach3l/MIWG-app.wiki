@@ -1,3 +1,7 @@
 * /
 
 * /map
+
+* /missing
+
+* /missing/id
