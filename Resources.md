@@ -14,3 +14,5 @@
 
 [Folium-Flask-Maps](https://python-visualization.github.io/folium/flask.html)
 
+[city-state data](https://simplemaps.com/data/us-cities)
+
