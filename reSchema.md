@@ -1,0 +1,1 @@
+[Link to schema](https://drawsql.app/projectkil/diagrams/miwgmap/embed)
