@@ -1,5 +1,13 @@
-/api/users
+## /api/users
+ - [ ] / GETs all users
+ - [ ] /signup POSTs new user
 
-/api/session
+## /api/session
+- [ ] POST logs in user
+- [ ] DELETE logs out
+- [ ] /current loads session
 
-/api/missing
+## /api/missing
+- [ ] POSTs a new MIWG to db
+- [ ] GETs all MIWG
+- [ ] /id GETs individual MIWG
