@@ -10,9 +10,5 @@
 
 ## Map Resources
 
-[React-Simple-Maps](https://www.react-simple-maps.io/docs/marker/)
-
-[Folium-Flask-Maps](https://python-visualization.github.io/folium/flask.html)
-
-[city-state data](https://simplemaps.com/data/us-cities)
+[react-google-maps/api](https://www.npmjs.com/package/@react-google-maps/api)
 
